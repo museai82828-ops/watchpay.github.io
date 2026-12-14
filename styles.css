@@ -1149,3 +1149,124 @@ code {
   color: var(--blue);
   text-decoration: underline;
 }
+
+/* Compliance / Transparency Box */
+.compliance-box {
+  border-radius: 20px;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .compliance-box {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+  }
+}
+
+.compliance-item h4 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.compliance-item p {
+  margin-top: 0.4rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.compliance-item a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.meta-disclaimer {
+  margin-top: 2rem;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.03);
+  border: 1px solid var(--border);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Non-intrusive Cookie Banner */
+.cookie-banner {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  max-width: 680px;
+  margin: 0 auto;
+  z-index: 60;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.9rem 1.15rem;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .cookie-banner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.cookie-text {
+  font-size: 0.8rem;
+  color: var(--text-body);
+}
+
+.cookie-text a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.cookie-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.cookie-btn {
+  padding: 0.45rem 0.9rem;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  transition: background 0.15s ease;
+}
+
+.cookie-decline {
+  background: #f1f5f9;
+  color: var(--text-body);
+}
+
+.cookie-decline:hover {
+  background: #e2e8f0;
+}
+
+.cookie-accept {
+  background: var(--indigo);
+  border-color: var(--indigo);
+  color: #ffffff;
+}
+
+.cookie-accept:hover {
+  background: var(--blue);
+}

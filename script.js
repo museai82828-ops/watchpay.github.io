@@ -2,6 +2,7 @@
   var APK_PATH = 'watchpay.apk';
   var APK_FILENAME = 'watchpay.apk';
   var UTM_KEY = 'watchpay_campaign_attribution';
+  var CONSENT_KEY = 'watchpay_cookie_consent';
   var TRACKED_PARAMS = [
     'utm_source',
     'utm_medium',
@@ -11,6 +12,14 @@
     'fbclid',
     'igshid'
   ];
+
+  function hasAnalyticsConsent() {
+    try {
+      return window.localStorage.getItem(CONSENT_KEY) === 'accepted';
+    } catch (e) {
+      return false;
+    }
+  }
 
   // 1. Capture Instagram / Campaign UTM parameters
   function captureCampaignParams() {
@@ -48,6 +57,8 @@
   }
 
   function trackEvent(eventName, details) {
+    if (!hasAnalyticsConsent()) return;
+
     var attribution = getCampaignParams();
     var payload = Object.assign({}, details || {});
     if (attribution) {
@@ -61,6 +72,35 @@
     if (typeof window.fbq === 'function') {
       window.fbq('trackCustom', eventName, payload);
     }
+  }
+
+  // Cookie / Privacy Notice Banner
+  var cookieBanner = document.getElementById('cookieBanner');
+  var cookieAccept = document.getElementById('cookieAccept');
+  var cookieDecline = document.getElementById('cookieDecline');
+
+  try {
+    if (cookieBanner && !window.localStorage.getItem(CONSENT_KEY)) {
+      cookieBanner.classList.remove('hidden');
+    }
+  } catch (e) {
+    // Ignore storage errors
+  }
+
+  if (cookieAccept) {
+    cookieAccept.addEventListener('click', function () {
+      try { window.localStorage.setItem(CONSENT_KEY, 'accepted'); } catch (e) {}
+      if (cookieBanner) cookieBanner.classList.add('hidden');
+      var campaign = getCampaignParams();
+      if (campaign) trackEvent('campaign_landing_view', campaign);
+    });
+  }
+
+  if (cookieDecline) {
+    cookieDecline.addEventListener('click', function () {
+      try { window.localStorage.setItem(CONSENT_KEY, 'essential'); } catch (e) {}
+      if (cookieBanner) cookieBanner.classList.add('hidden');
+    });
   }
 
   // 2. Mobile Navigation Toggle
