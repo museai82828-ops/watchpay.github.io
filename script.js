@@ -128,7 +128,7 @@
 
     var originalHTML = button.innerHTML;
     button.disabled = true;
-    button.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Preparing ' + APK_FILENAME + '...</span>';
+    button.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Preparing WatchPay...</span>';
 
     setTimeout(function () {
       var link = document.createElement('a');
