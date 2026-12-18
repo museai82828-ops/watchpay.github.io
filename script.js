@@ -1,8 +1,8 @@
 (function () {
-  var APK_PATH = 'watchpay.apk';
-  var APK_FILENAME = 'watchpay.apk';
-  var UTM_KEY = 'watchpay_campaign_attribution';
-  var CONSENT_KEY = 'watchpay_cookie_consent';
+  var APK_PATH = 'Dppay.apk';
+  var APK_FILENAME = 'Dppay.apk';
+  var UTM_KEY = 'dppay_campaign_attribution';
+  var CONSENT_KEY = 'dppay_cookie_consent';
   var TRACKED_PARAMS = [
     'utm_source',
     'utm_medium',
@@ -128,7 +128,7 @@
 
     var originalHTML = button.innerHTML;
     button.disabled = true;
-    button.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Preparing WatchPay...</span>';
+    button.innerHTML = '<span class="spinner" aria-hidden="true"></span><span>Preparing DpPay...</span>';
 
     setTimeout(function () {
       var link = document.createElement('a');
