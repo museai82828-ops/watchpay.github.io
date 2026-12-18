@@ -6,13 +6,13 @@
   <title>DpPay — Official Android App Download</title>
   <meta
     name="description"
-    content="Welcome to DpPay. Enjoy loyalty rewards and gifts on your online orders. Download the official DpPay Android app."
+    content="Welcome to DpPay. Get extra value, loyalty rewards, and gifts on your online orders. Download the official DpPay Android app."
   />
-  <meta name="theme-color" content="#f7fbf9" />
+  <meta name="theme-color" content="#040b07" />
   <meta property="og:title" content="DpPay — Official Android App Download" />
   <meta
     property="og:description"
-    content="Enjoy loyalty rewards and gifts on your online orders. Download the official DpPay Android app."
+    content="Get extra value, loyalty rewards, and gifts on your online orders. Download the official DpPay Android app."
   />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="logo.png" />
@@ -36,7 +36,7 @@
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#hero">Home</a>
+        <a href="#hero" class="active">Home</a>
         <a href="#features">Features</a>
         <a href="#how-to-download">How to Install</a>
         <a href="terms.html">Terms</a>
@@ -45,7 +45,7 @@
 
       <div class="nav-actions">
         <button type="button" class="btn-glow btn-sm js-download-btn">
-          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
             <polyline points="7 10 12 15 17 10" />
             <line x1="12" y1="15" x2="12" y2="3" />
@@ -84,18 +84,19 @@
   <main>
     <!-- Hero Section -->
     <section id="hero" class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="orb orb-1" aria-hidden="true"></div>
       <div class="orb orb-2" aria-hidden="true"></div>
 
       <div class="container hero-grid">
-        <!-- Mobile-only Top: Big Square Logo + Download Button -->
+        <!-- Mobile-only Top: Spotlight Logo Card + Instant Download -->
         <div class="mobile-hero-top">
           <div class="mobile-big-logo-wrap">
             <img src="logo.png" alt="DpPay App Logo" class="mobile-big-logo" />
           </div>
           <div class="mobile-app-label">
             <span>DpPay</span>
-            <span class="mobile-app-tag">Android</span>
+            <span class="mobile-app-tag">Official Android</span>
           </div>
           <div class="cta-wrapper" data-download-group>
             <button type="button" class="btn-glow btn-lg js-download-btn">
@@ -126,6 +127,7 @@
         <div class="hero-content">
           <div class="hero-badge">
             <img src="logo.png" alt="DpPay Official Logo" class="badge-logo" />
+            <span class="badge-live-dot" aria-hidden="true"></span>
             <span class="badge-title">DpPay</span>
             <span class="badge-dot">•</span>
             <span class="badge-platform">
@@ -152,14 +154,24 @@
 
           <!-- Primary Download CTA (Desktop) -->
           <div class="cta-wrapper desktop-only-cta" data-download-group>
-            <button type="button" class="btn-glow btn-lg js-download-btn">
-              <svg class="icon-md btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                <polyline points="7 10 12 15 17 10" />
-                <line x1="12" y1="15" x2="12" y2="3" />
-              </svg>
-              <span class="btn-label">Download DpPay</span>
-            </button>
+            <div class="cta-row">
+              <button type="button" class="btn-glow btn-lg js-download-btn">
+                <svg class="icon-md btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span class="btn-label">Download DpPay</span>
+              </button>
+
+              <a href="#how-to-download" class="btn-outline btn-lg">
+                <span>How to Install</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
 
             <div class="download-status hidden" role="status" aria-live="polite">
               <svg class="icon-sm status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -176,55 +188,76 @@
             </div>
           </div>
 
-          <!-- App Metadata -->
-          <div class="meta-row">
-            <span class="meta-item">
-              <svg class="icon-sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
-                <line x1="12" y1="18" x2="12.01" y2="18" />
-              </svg>
-              Platform: Android
-            </span>
-            <span class="meta-item">
-              <svg class="icon-sm text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="12" y1="18" x2="12" y2="12" />
-                <polyline points="9 15 12 18 15 15" />
-              </svg>
-              App Size: 13.0 MB
-            </span>
-            <span class="meta-item">
-              <svg class="icon-sm text-indigo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                <polyline points="9 12 11 14 15 10" />
-              </svg>
-              Official DpPay App
-            </span>
+          <!-- App Metadata Spec Bar -->
+          <div class="meta-card">
+            <div class="meta-item">
+              <div class="meta-icon-wrap">
+                <svg class="icon-sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </div>
+              <div>
+                <span class="meta-label">Platform</span>
+                <strong class="meta-val">Android</strong>
+              </div>
+            </div>
+
+            <div class="meta-divider" aria-hidden="true"></div>
+
+            <div class="meta-item">
+              <div class="meta-icon-wrap">
+                <svg class="icon-sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="12" y1="18" x2="12" y2="12" />
+                  <polyline points="9 15 12 18 15 15" />
+                </svg>
+              </div>
+              <div>
+                <span class="meta-label">App Size</span>
+                <strong class="meta-val">13.0 MB</strong>
+              </div>
+            </div>
+
+            <div class="meta-divider" aria-hidden="true"></div>
+
+            <div class="meta-item">
+              <div class="meta-icon-wrap">
+                <svg class="icon-sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <div>
+                <span class="meta-label">Package</span>
+                <strong class="meta-val">Official DpPay App</strong>
+              </div>
+            </div>
           </div>
 
           <!-- Trust Pills -->
           <div class="trust-grid">
             <div class="trust-pill">
-              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="icon-xs text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
               <span>No External Redirects</span>
             </div>
             <div class="trust-pill">
-              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="icon-xs text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
               <span>Clean Android Interface</span>
             </div>
             <div class="trust-pill">
-              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="icon-xs text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
               <span>Transparent Policies</span>
             </div>
             <div class="trust-pill">
-              <svg class="icon-xs text-blue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="icon-xs text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
               <span>Fast Mobile Setup</span>
@@ -232,9 +265,15 @@
           </div>
         </div>
 
-        <!-- Smartphone Mockup -->
+        <!-- Redesigned Smartphone Mockup -->
         <div class="hero-mockup">
           <div class="phone-glow" aria-hidden="true"></div>
+
+          <div class="float-chip float-chip-top" aria-hidden="true">
+            <span class="chip-dot"></span>
+            <span>Direct Official APK</span>
+          </div>
+
           <div class="phone-frame">
             <div class="phone-screen">
               <div class="phone-status">
@@ -270,11 +309,15 @@
                 <p class="app-card-desc">
                   Your dashboard is synced and ready for today&apos;s digital activities.
                 </p>
+                <div class="app-card-footer">
+                  <span>Loyalty Hub</span>
+                  <span class="app-card-badge">Synced &bull; Live</span>
+                </div>
               </div>
 
               <div class="app-mini-grid">
                 <div class="app-mini-card">
-                  <div class="mini-icon blue">
+                  <div class="mini-icon">
                     <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <rect x="3" y="3" width="7" height="7" />
                       <rect x="14" y="3" width="7" height="7" />
@@ -286,7 +329,7 @@
                   <p class="mini-sub">Clean overview</p>
                 </div>
                 <div class="app-mini-card">
-                  <div class="mini-icon violet">
+                  <div class="mini-icon">
                     <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
                     </svg>
@@ -308,6 +351,14 @@
               </div>
             </div>
           </div>
+
+          <div class="float-chip float-chip-bottom" aria-hidden="true">
+            <svg class="icon-xs text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <polyline points="9 12 11 14 15 10" />
+            </svg>
+            <span>Rewards &amp; Gifts Ready</span>
+          </div>
         </div>
       </div>
     </section>
@@ -325,7 +376,8 @@
 
         <div class="features-grid">
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-blue">
+            <span class="feature-num">01</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
               </svg>
@@ -335,7 +387,8 @@
           </article>
 
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-indigo">
+            <span class="feature-num">02</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z" />
               </svg>
@@ -345,7 +398,8 @@
           </article>
 
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-emerald">
+            <span class="feature-num">03</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
                 <polyline points="9 12 11 14 15 10" />
@@ -356,7 +410,8 @@
           </article>
 
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-amber">
+            <span class="feature-num">04</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
               </svg>
@@ -366,7 +421,8 @@
           </article>
 
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-violet">
+            <span class="feature-num">05</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="3" width="7" height="7" />
                 <rect x="14" y="3" width="7" height="7" />
@@ -379,7 +435,8 @@
           </article>
 
           <article class="glass-card feature-card">
-            <div class="feature-icon icon-sky">
+            <span class="feature-num">06</span>
+            <div class="feature-icon">
               <svg class="icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polyline points="23 4 23 10 17 10" />
                 <polyline points="1 20 1 14 7 14" />
@@ -398,7 +455,7 @@
       <div class="container">
         <div class="glass-card install-box">
           <div class="section-head">
-            <span class="section-tag tag-blue">Quick 3-Step Setup</span>
+            <span class="section-tag">Quick 3-Step Setup</span>
             <h2 class="section-title">How to Download &amp; Install</h2>
             <p class="section-desc">
               Installing DpPay on your Android phone takes less than a minute.
@@ -465,9 +522,13 @@
           </div>
 
           <div class="install-bottom" data-download-group>
-            <p class="install-ready">
-              Ready to install? Official Android app: <strong>DpPay</strong>
-            </p>
+            <div class="install-ready-wrap">
+              <img src="logo.png" alt="DpPay Icon" class="install-mini-logo" />
+              <div>
+                <p class="install-ready">Ready to install? Official Android app: <strong>DpPay</strong></p>
+                <p class="install-ready-sub">Direct official package &bull; Dppay.apk (13.0 MB)</p>
+              </div>
+            </div>
             <div class="install-cta">
               <button type="button" class="btn-glow btn-md js-download-btn">
                 <svg class="icon-sm btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -494,6 +555,7 @@
           </div>
         </div>
       </div>
+
       <div class="container">
         <div class="glass-card compliance-box">
           <div class="compliance-item">

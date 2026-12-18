@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — DpPay</title>
   <meta name="description" content="Privacy Policy for the DpPay website and Android application." />
-  <meta name="theme-color" content="#f7fbf9" />
+  <meta name="theme-color" content="#040b07" />
   <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -32,6 +33,28 @@
       <div class="nav-actions">
         <a href="Dppay.apk" download="Dppay.apk" class="btn-glow btn-sm">Download App</a>
       </div>
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html" class="mobile-link">Home</a>
+      <a href="index.html#features" class="mobile-link">Features</a>
+      <a href="index.html#how-to-download" class="mobile-link">How to Install</a>
+      <a href="terms.html" class="mobile-link">Terms &amp; Conditions</a>
+      <a href="privacy.html" class="mobile-link">Privacy Policy</a>
+      <a href="Dppay.apk" download="Dppay.apk" class="btn-glow btn-block">Download DpPay</a>
     </div>
   </header>
 
@@ -128,5 +151,7 @@
       </div>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
